@@ -1,0 +1,11 @@
+Experience,Age,Education,JobRole,Location,Salary
+1,22,Bachelor,Developer,India,25000
+2,24,Bachelor,Analyst,India,30000
+3,26,Master,Manager,US,40000
+4,28,Master,Developer,UK,45000
+5,30,PhD,Analyst,India,60000
+6,32,Bachelor,Manager,US,65000
+7,35,Master,Developer,India,70000
+8,38,PhD,Analyst,UK,85000
+10,40,Master,Manager,US,90000
+12,45,PhD,Developer,India,120000
